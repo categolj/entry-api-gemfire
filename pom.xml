@@ -69,7 +69,7 @@
     <dependency>
       <groupId>io.opentelemetry.contrib</groupId>
       <artifactId>opentelemetry-samplers</artifactId>
-      <version>1.58.0-alpha</version>
+      <version>1.62.1-alpha</version>
     </dependency>
     <dependency>
       <groupId>org.springframework.boot</groupId>

@@ -421,7 +421,7 @@
     <repository>
       <id>kagami-gemfire</id>
       <name>Kagami Repository - gemfire</name>
-      <url>https://kagami.maki.lol/artifacts/gemfire</url>
+      <url>https://kagami.apps.sluice.ik.am/artifacts/gemfire</url>
     </repository>
   </repositories>
 </project>

@@ -1,8 +1,8 @@
-image: ghcr.io/categolj/entry-api-gemfire@sha256:2fc814cc3b554c3fdcc1d2d1b819ed4e5cf57b70855f986341acd54c1c080cfe
-git_revision: 579c5d48a891701b1da3f96ad7f714f7312f6c07
+image: ghcr.io/categolj/entry-api-gemfire@sha256:3212d31f5cdd3ba8493d0d1d7ba91917db9054e068408c1335793822d63f21b4
+git_revision: 6605b8c73a8853f68b63562ea00d76a30a92929e
 deployment:
   image:
     repository: ghcr.io/categolj/entry-api-gemfire
-    digest: sha256:2fc814cc3b554c3fdcc1d2d1b819ed4e5cf57b70855f986341acd54c1c080cfe
+    digest: sha256:3212d31f5cdd3ba8493d0d1d7ba91917db9054e068408c1335793822d63f21b4
   podLabels:
-    github.com/revision: 579c5d48a891701b1da3f96ad7f714f7312f6c07
+    github.com/revision: 6605b8c73a8853f68b63562ea00d76a30a92929e

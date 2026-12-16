@@ -6,6 +6,7 @@ on:
     paths:
     - src/**
     - pom.xml
+    - mvnw.cmd
     - ui/**
     - .github/workflows/ci.yaml
   pull_request:
@@ -15,6 +16,7 @@ on:
     - src/**
     - ui/**
     - pom.xml
+    - mvnw.cmd
     - .github/workflows/ci.yaml
 jobs:
   unit-test:
